@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Fast, robust single-qubit gates on a transmon: Gaussian vs DRAG vs GRAPE"
+authors:
+  - name: "Hussain Zia"
+    affiliation: "Bahria University, Karachi"
+date-released: 2026-12-08
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hussainzia/qubit-pulse-control"
+keywords:
+  - quantum computing
+  - quantum optimal control
+  - superconducting qubits
+  - transmon
+  - DRAG
+  - GRAPE
